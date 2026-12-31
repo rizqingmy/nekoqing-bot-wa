@@ -1,0 +1,7 @@
+node_modules/
+auth_info/
+tmp/
+.env
+database/users.json
+database/memory.json
+*.log
